@@ -1,0 +1,362 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.33,0:00:09.13,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:16.73,0:00:19.05,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:27.21,0:00:30.01,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:32.25,0:00:35.05,Default,,0,0,0,,[panting]
+Dialogue: 0,0:00:45.69,0:00:48.01,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:00:50.17,0:00:51.89,Default,,0,0,0,,[Robin on Communicator] {\i1}Robin{\i0}\Nto Wildebeest. Do you read me?
+Dialogue: 0,0:00:51.97,0:00:54.29,Default,,0,0,0,,{\i1}Come in. Over.{\i0}
+Dialogue: 0,0:00:54.37,0:00:56.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:00:56.13,0:00:57.69,Default,,0,0,0,,{\i1}Answer me! Wildebeest!{\i0}
+Dialogue: 0,0:00:57.77,0:00:59.09,Default,,0,0,0,,[shattering]
+Dialogue: 0,0:01:03.09,0:01:04.85,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:01:06.93,0:01:11.17,Default,,0,0,0,,{\i1}IJ' When there's trouble\Nyou know who to call N{\i0}
+Dialogue: 0,0:01:11.25,0:01:12.65,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:12.73,0:01:17.01,Default,,0,0,0,,{\i1}IJ' From their tower\Nthey can see it all N{\i0}
+Dialogue: 0,0:01:17.09,0:01:18.37,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:18.45,0:01:20.97,Default,,0,0,0,,{\i1}IJ' When there's evil\Non the attack N'{\i0}
+Dialogue: 0,0:01:21.05,0:01:23.73,Default,,0,0,0,,{\i1}IJ' You can rest knowing\Nthey got your back IJ'{\i0}
+Dialogue: 0,0:01:23.81,0:01:28.21,Default,,0,0,0,,{\i1}IJ' 'Cause when the world needs\Nheroes on patrol N{\i0}
+Dialogue: 0,0:01:28.29,0:01:30.33,Default,,0,0,0,,{\i1}IJ' Teen Titans H'\NIJ' Go N'{\i0}
+Dialogue: 0,0:01:32.13,0:01:36.05,Default,,0,0,0,,{\i1}IJ' With their superpowers\Nthey unite N{\i0}
+Dialogue: 0,0:01:36.13,0:01:37.49,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:37.57,0:01:41.81,Default,,0,0,0,,{\i1}IJ' Never met a villain\Nthat they liked H'{\i0}
+Dialogue: 0,0:01:41.89,0:01:43.29,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:01:43.37,0:01:46.09,Default,,0,0,0,,{\i1}IJ' They've got the bad guys\Non the run N{\i0}
+Dialogue: 0,0:01:46.17,0:01:48.73,Default,,0,0,0,,{\i1}IJ' They never stop\Ntill thejob gets done N{\i0}
+Dialogue: 0,0:01:48.81,0:01:53.25,Default,,0,0,0,,{\i1}IJ' 'Cause when the world\Nis losing all control N'{\i0}
+Dialogue: 0,0:01:53.33,0:01:55.21,Default,,0,0,0,,{\i1}IJ' Teen Titans H'\NIJ' Go N'{\i0}
+Dialogue: 0,0:01:57.13,0:01:59.09,Default,,0,0,0,,{\i1}IJ' One two three four go N'{\i0}
+Dialogue: 0,0:01:59.17,0:02:00.21,Default,,0,0,0,,{\i1}IJ' Teen Titans H'{\i0}
+Dialogue: 0,0:02:03.37,0:02:05.69,Default,,0,0,0,,[instrumental music]
+Dialogue: 0,0:02:11.29,0:02:14.61,Default,,0,0,0,,We have captured\None of their pawns.
+Dialogue: 0,0:02:14.69,0:02:18.37,Default,,0,0,0,,Wildebeest is just\Nthe first of many.
+Dialogue: 0,0:02:18.45,0:02:20.53,Default,,0,0,0,,The young Titans' days
+Dialogue: 0,0:02:20.61,0:02:22.29,Default,,0,0,0,,are numbered.
+Dialogue: 0,0:02:22.37,0:02:24.53,Default,,0,0,0,,{\i1}Qui!{\i0}
+Dialogue: 0,0:02:24.61,0:02:27.77,Default,,0,0,0,,Pity the Communicator\Nwas not retrieved.
+Dialogue: 0,0:02:27.85,0:02:30.05,Default,,0,0,0,,With it, we could listen\Nto their conversations
+Dialogue: 0,0:02:30.13,0:02:32.29,Default,,0,0,0,,and know what they are planning.
+Dialogue: 0,0:02:32.37,0:02:35.17,Default,,0,0,0,,Not to worry, Monsieur Mallah.
+Dialogue: 0,0:02:35.25,0:02:36.97,Default,,0,0,0,,In the end
+Dialogue: 0,0:02:37.05,0:02:39.33,Default,,0,0,0,,evil always prevails.
+Dialogue: 0,0:02:39.41,0:02:41.73,Default,,0,0,0,,We will soon be able to follow
+Dialogue: 0,0:02:41.81,0:02:43.53,Default,,0,0,0,,their every move.
+Dialogue: 0,0:02:43.61,0:02:46.29,Default,,0,0,0,,[Mallah]\NAnd then we destroy them.
+Dialogue: 0,0:02:47.61,0:02:50.77,Default,,0,0,0,,From the jungles to the arctic,
+Dialogue: 0,0:02:50.85,0:02:53.37,Default,,0,0,0,,and everywhere in between,
+Dialogue: 0,0:02:53.45,0:02:55.29,Default,,0,0,0,,there will be no place
+Dialogue: 0,0:02:55.37,0:02:57.21,Default,,0,0,0,,for them to hide.
+Dialogue: 0,0:02:57.29,0:03:00.93,Default,,0,0,0,,We have already located\Ntheir friend, Hot Spot.
+Dialogue: 0,0:03:01.01,0:03:04.57,Default,,0,0,0,,He will be no match\Nfor my best operative.
+Dialogue: 0,0:03:05.93,0:03:08.09,Default,,0,0,0,,Queen takes pawn.
+Dialogue: 0,0:03:09.81,0:03:12.17,Default,,0,0,0,,[Mallah] I know I would\Nnot wish to meet her
+Dialogue: 0,0:03:12.25,0:03:13.85,Default,,0,0,0,,in a dark alley.
+Dialogue: 0,0:03:18.25,0:03:20.89,Default,,0,0,0,,{\i1}[Rouge]\NMadame Rouge to Brain.{\i0}
+Dialogue: 0,0:03:21.01,0:03:24.09,Default,,0,0,0,,{\i1}[The{\i0} Brain {\i1}on radio]\NYour target is within reach?{\i0}
+Dialogue: 0,0:03:28.01,0:03:29.13,Default,,0,0,0,,Stop!
+Dialogue: 0,0:03:32.33,0:03:33.65,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:03:39.57,0:03:40.69,Default,,0,0,0,,[panting]
+Dialogue: 0,0:03:42.45,0:03:45.09,Default,,0,0,0,,He is so close. I can feel it.
+Dialogue: 0,0:03:50.13,0:03:52.81,Default,,0,0,0,,{\i1}[The Brain]\NRemember, your objective{\i0}
+Dialogue: 0,0:03:52.89,0:03:54.77,Default,,0,0,0,,{\i1}is the Communicator{\i0}
+Dialogue: 0,0:03:54.85,0:03:56.57,Default,,0,0,0,,{\i1}not the Titan.{\i0}
+Dialogue: 0,0:03:56.65,0:04:00.37,Default,,0,0,0,,{\i1}We don't want a mistake\Nlike last time.{\i0}
+Dialogue: 0,0:04:00.45,0:04:02.49,Default,,0,0,0,,Iam still not understanding
+Dialogue: 0,0:04:02.57,0:04:05.17,Default,,0,0,0,,why we go after\Nthese honorary Titans
+Dialogue: 0,0:04:05.25,0:04:07.85,Default,,0,0,0,,instead of Robin\Nand his companions.
+Dialogue: 0,0:04:07.93,0:04:10.65,Default,,0,0,0,,A good player learns everything
+Dialogue: 0,0:04:10.73,0:04:12.25,Default,,0,0,0,,about his opponent
+Dialogue: 0,0:04:12.33,0:04:14.69,Default,,0,0,0,,before beginning a game.
+Dialogue: 0,0:04:14.77,0:04:16.37,Default,,0,0,0,,How they live,
+Dialogue: 0,0:04:16.45,0:04:18.57,Default,,0,0,0,,breathe, fight.
+Dialogue: 0,0:04:18.65,0:04:22.21,Default,,0,0,0,,We will learn what we can\Nfrom their friends,
+Dialogue: 0,0:04:22.29,0:04:25.21,Default,,0,0,0,,then we will learn even more
+Dialogue: 0,0:04:25.29,0:04:26.93,Default,,0,0,0,,from their enemies.
+Dialogue: 0,0:04:27.09,0:04:28.73,Default,,0,0,0,,{\i1}[Rouge]\NI am thinking we should--{\i0}
+Dialogue: 0,0:04:28.81,0:04:31.05,Default,,0,0,0,,I have no interest
+Dialogue: 0,0:04:31.13,0:04:33.13,Default,,0,0,0,,in what you think.
+Dialogue: 0,0:04:33.21,0:04:34.53,Default,,0,0,0,,You are not to go
+Dialogue: 0,0:04:34.61,0:04:36.09,Default,,0,0,0,,after the Teen Titans
+Dialogue: 0,0:04:36.17,0:04:38.13,Default,,0,0,0,,until I say.
+Dialogue: 0,0:04:38.29,0:04:40.77,Default,,0,0,0,,{\i1}Do you follow?{\i0}
+Dialogue: 0,0:04:40.85,0:04:43.29,Default,,0,0,0,,I understand...
+Dialogue: 0,0:04:43.37,0:04:44.33,Default,,0,0,0,,...for now.
+Dialogue: 0,0:04:50.37,0:04:53.17,Default,,0,0,0,,[panting]
+Dialogue: 0,0:04:56.29,0:04:57.41,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:04:58.17,0:04:59.13,Default,,0,0,0,,Drop it!
+Dialogue: 0,0:04:59.21,0:05:01.81,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:05:01.89,0:05:03.01,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:05:07.89,0:05:10.37,Default,,0,0,0,,{\i1}[Rouge] You like to\Nfight criminals, no?{\i0}
+Dialogue: 0,0:05:15.57,0:05:16.85,Default,,0,0,0,,It's just part of the job.
+Dialogue: 0,0:05:16.93,0:05:19.97,Default,,0,0,0,,Perhaps you are wanting\Nto fight me, too?
+Dialogue: 0,0:05:20.17,0:05:22.89,Default,,0,0,0,,I'm sure a nice lady like you\Nwouldn't wanna fight me.
+Dialogue: 0,0:05:22.97,0:05:25.29,Default,,0,0,0,,I would not be so sure.
+Dialogue: 0,0:05:25.37,0:05:26.29,Default,,0,0,0,,Huh?
+Dialogue: 0,0:05:30.33,0:05:33.29,Default,,0,0,0,,You might wish to call\Nyour friends for backup.
+Dialogue: 0,0:05:34.85,0:05:37.49,Default,,0,0,0,,- Friends?\N- The Teen Titans.
+Dialogue: 0,0:05:37.57,0:05:39.89,Default,,0,0,0,,You are an honorary member, no?
+Dialogue: 0,0:05:39.97,0:05:41.81,Default,,0,0,0,,- I work alone.\N- Good.
+Dialogue: 0,0:05:41.89,0:05:44.65,Default,,0,0,0,,Then this should\Nonly take a second.
+Dialogue: 0,0:05:44.73,0:05:46.01,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:05:46.09,0:05:47.45,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:05:52.73,0:05:54.61,Default,,0,0,0,,You stop a common thief,
+Dialogue: 0,0:05:54.69,0:05:57.05,Default,,0,0,0,,but what about a real villain?
+Dialogue: 0,0:05:57.13,0:05:59.77,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:05.13,0:06:06.17,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:06.97,0:06:08.69,Default,,0,0,0,,When will the children learn?
+Dialogue: 0,0:06:08.77,0:06:11.41,Default,,0,0,0,,No one escapes the reach\Nof Madame Rouge.
+Dialogue: 0,0:06:17.33,0:06:18.45,Default,,0,0,0,,[gasps]
+Dialogue: 0,0:06:23.17,0:06:25.97,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:06:27.73,0:06:29.49,Default,,0,0,0,,You cannot outrun me.
+Dialogue: 0,0:06:29.73,0:06:31.25,Default,,0,0,0,,[Hot Spot]\NI don't wanna have to hurt you.
+Dialogue: 0,0:06:31.33,0:06:34.09,Default,,0,0,0,,It is not me\Nyou should worry about.
+Dialogue: 0,0:06:37.93,0:06:39.73,Default,,0,0,0,,[gasps]\NWhat are you?
+Dialogue: 0,0:06:40.05,0:06:42.69,Default,,0,0,0,,Iam whatever I wish to be.
+Dialogue: 0,0:06:42.77,0:06:44.05,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:51.45,0:06:53.93,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:06:55.53,0:06:58.33,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:07:00.21,0:07:01.33,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:07:05.45,0:07:08.17,Default,,0,0,0,,[panting]
+Dialogue: 0,0:07:08.25,0:07:10.21,Default,,0,0,0,,- Looking for me?\N- Huh?
+Dialogue: 0,0:07:16.41,0:07:19.41,Default,,0,0,0,,You cannot touch me. Ha.
+Dialogue: 0,0:07:19.49,0:07:20.73,Default,,0,0,0,,[Qroans]
+Dialogue: 0,0:07:20.81,0:07:22.69,Default,,0,0,0,,Looks like\Nyou can't touch me, either.
+Dialogue: 0,0:07:26.45,0:07:27.57,Default,,0,0,0,,[crash]
+Dialogue: 0,0:07:28.69,0:07:29.69,Default,,0,0,0,,Good as new.
+Dialogue: 0,0:07:34.73,0:07:36.25,Default,,0,0,0,,Huh? Robin?
+Dialogue: 0,0:07:36.57,0:07:37.89,Default,,0,0,0,,Hot Spot, this way!
+Dialogue: 0,0:07:38.05,0:07:39.73,Default,,0,0,0,,Man, am I glad to see you!
+Dialogue: 0,0:07:39.97,0:07:41.21,Default,,0,0,0,,Come with me!
+Dialogue: 0,0:07:43.13,0:07:44.09,Default,,0,0,0,,In here!
+Dialogue: 0,0:07:52.33,0:07:53.65,Default,,0,0,0,,Madame Rouge.
+Dialogue: 0,0:07:53.73,0:07:55.25,Default,,0,0,0,,The Brotherhood of Evil\Nis the worst group
+Dialogue: 0,0:07:55.33,0:07:56.57,Default,,0,0,0,,I've ever dealt with.
+Dialogue: 0,0:07:56.65,0:07:58.61,Default,,0,0,0,,And she\Nis the most vicious of them all.
+Dialogue: 0,0:07:58.85,0:08:01.49,Default,,0,0,0,,Yeah, I've never fought\Nanyone like her!
+Dialogue: 0,0:08:01.57,0:08:03.13,Default,,0,0,0,,She is one of a kind.
+Dialogue: 0,0:08:03.45,0:08:06.17,Default,,0,0,0,,- What does she want with me?\N- They're going after Titans.
+Dialogue: 0,0:08:06.25,0:08:08.41,Default,,0,0,0,,We think they may have gotten\NWildebeest already.
+Dialogue: 0,0:08:09.17,0:08:10.41,Default,,0,0,0,,Why?
+Dialogue: 0,0:08:10.49,0:08:12.45,Default,,0,0,0,,Wi|debeest's Communicator\Nwas broken.
+Dialogue: 0,0:08:12.53,0:08:14.05,Default,,0,0,0,,My guess is\Nshe was trying to get it
+Dialogue: 0,0:08:14.13,0:08:15.81,Default,,0,0,0,,to track down the Titans.
+Dialogue: 0,0:08:15.89,0:08:17.13,Default,,0,0,0,,I never wanted\Nto put you in danger
+Dialogue: 0,0:08:17.21,0:08:18.73,Default,,0,0,0,,by giving you the Communicator.
+Dialogue: 0,0:08:18.81,0:08:20.61,Default,,0,0,0,,Iwould understand\Nif you want to give it back.
+Dialogue: 0,0:08:20.85,0:08:22.49,Default,,0,0,0,,I like being an honorary Titan.
+Dialogue: 0,0:08:22.57,0:08:24.65,Default,,0,0,0,,Anyway, it's better\Nif I hold on to it.
+Dialogue: 0,0:08:24.73,0:08:27.25,Default,,0,0,0,,Rouge can't touch me.\NWhat are we gonna do?
+Dialogue: 0,0:08:27.33,0:08:30.01,Default,,0,0,0,,We've just gotta stick together.
+Dialogue: 0,0:08:30.09,0:08:32.33,Default,,0,0,0,,Aren't you cold?
+Dialogue: 0,0:08:32.41,0:08:34.37,Default,,0,0,0,,I'm going to make sure\Nwe weren't followed.
+Dialogue: 0,0:08:34.45,0:08:36.77,Default,,0,0,0,,You should power down,\Nconserve some energy.
+Dialogue: 0,0:08:36.85,0:08:38.97,Default,,0,0,0,,I prefer to keep my powers on.
+Dialogue: 0,0:08:39.05,0:08:41.25,Default,,0,0,0,,We'll be ready\Nin case Rouge comes back.
+Dialogue: 0,0:08:41.33,0:08:43.41,Default,,0,0,0,,Okay, but you should\Nget some rest.
+Dialogue: 0,0:08:43.49,0:08:44.73,Default,,0,0,0,,I'll try.
+Dialogue: 0,0:08:52.01,0:08:53.97,Default,,0,0,0,,Madame Rouge to Brain.
+Dialogue: 0,0:08:54.05,0:08:57.65,Default,,0,0,0,,{\i1}[The{\i0} Brain {\i1}on radio] Have\Nyou accomplished your mission?{\i0}
+Dialogue: 0,0:08:57.73,0:09:00.37,Default,,0,0,0,,His powers, I cannot touch him.
+Dialogue: 0,0:09:00.45,0:09:02.45,Default,,0,0,0,,{\i1}You will bring me{\i0}
+Dialogue: 0,0:09:02.53,0:09:03.97,Default,,0,0,0,,{\i1}the Communicator.{\i0}
+Dialogue: 0,0:09:04.09,0:09:07.73,Default,,0,0,0,,I bring,\Nbut first I earn his trust,
+Dialogue: 0,0:09:07.81,0:09:09.65,Default,,0,0,0,,then I get Communicator
+Dialogue: 0,0:09:09.73,0:09:11.21,Default,,0,0,0,,my way.
+Dialogue: 0,0:09:16.81,0:09:18.25,Default,,0,0,0,,[Robin]\NWildebeest!
+Dialogue: 0,0:09:21.69,0:09:22.97,Default,,0,0,0,,Wildebeest?
+Dialogue: 0,0:09:25.01,0:09:27.13,Default,,0,0,0,,Wildebeest!
+Dialogue: 0,0:09:27.21,0:09:29.37,Default,,0,0,0,,Are you sure\Nwe are in the right location?
+Dialogue: 0,0:09:29.53,0:09:31.97,Default,,0,0,0,,This is where his last\Ntransmission originated.
+Dialogue: 0,0:09:39.73,0:09:41.09,Default,,0,0,0,,Something's not right.
+Dialogue: 0,0:09:46.33,0:09:47.77,Default,,0,0,0,,I'm going down there.
+Dialogue: 0,0:09:51.93,0:09:53.33,Default,,0,0,0,,His Communicator?
+Dialogue: 0,0:09:53.41,0:09:55.21,Default,,0,0,0,,And no sign of Wildebeest.
+Dialogue: 0,0:09:55.29,0:09:57.09,Default,,0,0,0,,Starfire, I want you\Nto get the Titans
+Dialogue: 0,0:09:57.17,0:09:58.61,Default,,0,0,0,,and continue searching here.
+Dialogue: 0,0:09:58.69,0:10:00.37,Default,,0,0,0,,What are you going to do?
+Dialogue: 0,0:10:01.73,0:10:03.65,Default,,0,0,0,,I'm going to find\Nwhoever did this.
+Dialogue: 0,0:10:11.53,0:10:12.81,Default,,0,0,0,,I've just called the Titans.
+Dialogue: 0,0:10:12.93,0:10:15.09,Default,,0,0,0,,They're gonna rendezvous with us\Noutside of town.
+Dialogue: 0,0:10:15.21,0:10:17.69,Default,,0,0,0,,- We've gotta go!\N- Maybe we should stay here.
+Dialogue: 0,0:10:17.77,0:10:20.09,Default,,0,0,0,,- Wait for backup.\N- We'll be fine!
+Dialogue: 0,0:10:20.17,0:10:22.97,Default,,0,0,0,,- What about Rouge?\N- I can handle Madame Rouge.
+Dialogue: 0,0:10:23.05,0:10:25.29,Default,,0,0,0,,How? She's practically\Nunstoppable!
+Dialogue: 0,0:10:25.45,0:10:26.61,Default,,0,0,0,,Indeed.
+Dialogue: 0,0:10:26.69,0:10:28.89,Default,,0,0,0,,I mean, yeah,\Nshe is impressive
+Dialogue: 0,0:10:28.97,0:10:29.93,Default,,0,0,0,,but we're Titans.
+Dialogue: 0,0:10:30.01,0:10:32.45,Default,,0,0,0,,I say we wait for the others.
+Dialogue: 0,0:10:32.53,0:10:34.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:10:34.77,0:10:37.41,Default,,0,0,0,,It's hot in here.\NYou've got to power down!
+Dialogue: 0,0:10:37.49,0:10:39.49,Default,,0,0,0,,You may be the leader\Nof the Titans and all,
+Dialogue: 0,0:10:39.57,0:10:41.93,Default,,0,0,0,,but I don't need anyone\Ntelling me when to power down.
+Dialogue: 0,0:10:42.17,0:10:44.33,Default,,0,0,0,,I wasn't trying\Nto tell you anything.
+Dialogue: 0,0:10:44.41,0:10:47.05,Default,,0,0,0,,I guess I'm just getting tired\Nof being cooped up.
+Dialogue: 0,0:10:47.21,0:10:48.41,Default,,0,0,0,,[snap]
+Dialogue: 0,0:10:48.49,0:10:50.97,Default,,0,0,0,,- What was that?\N- We're not safe here. Let's go!
+Dialogue: 0,0:10:57.61,0:10:59.01,Default,,0,0,0,,Maybe you should call Cyborg,
+Dialogue: 0,0:10:59.09,0:11:00.77,Default,,0,0,0,,make sure you've got\Nthe right coordinates.
+Dialogue: 0,0:11:01.49,0:11:02.81,Default,,0,0,0,,Firestar gave me\Nthe coordinates.
+Dialogue: 0,0:11:02.89,0:11:05.53,Default,,0,0,0,,We're heading\Nin the right direction.
+Dialogue: 0,0:11:05.61,0:11:07.77,Default,,0,0,0,,- Starfire?\N- That's what I said.
+Dialogue: 0,0:11:07.85,0:11:08.93,Default,,0,0,0,,I know what I'm doing!
+Dialogue: 0,0:11:09.93,0:11:11.29,Default,,0,0,0,,Trust me.
+Dialogue: 0,0:11:19.61,0:11:21.73,Default,,0,0,0,,[creaking]
+Dialogue: 0,0:11:23.05,0:11:25.09,Default,,0,0,0,,You expect me\Nto cross an oil field?
+Dialogue: 0,0:11:25.17,0:11:26.77,Default,,0,0,0,,I'll light the whole place up!
+Dialogue: 0,0:11:26.85,0:11:28.53,Default,,0,0,0,,Where we're going\Nis just on the other side.
+Dialogue: 0,0:11:28.61,0:11:30.85,Default,,0,0,0,,You only have to power down\Nfor a moment. Come on!
+Dialogue: 0,0:11:32.01,0:11:34.41,Default,,0,0,0,,I told you,\NI'm not powering down.
+Dialogue: 0,0:11:34.49,0:11:36.09,Default,,0,0,0,,Come with me. That's an order.
+Dialogue: 0,0:11:36.17,0:11:37.93,Default,,0,0,0,,I'm not one of your team!
+Dialogue: 0,0:11:38.01,0:11:39.49,Default,,0,0,0,,I don't have to do what you say!
+Dialogue: 0,0:11:39.85,0:11:41.25,Default,,0,0,0,,Maybe we should just split up.
+Dialogue: 0,0:11:41.33,0:11:43.21,Default,,0,0,0,,I'll find another way\Naround the oil field.
+Dialogue: 0,0:11:43.29,0:11:44.97,Default,,0,0,0,,We've got to stick together!
+Dialogue: 0,0:11:45.05,0:11:46.97,Default,,0,0,0,,I can take care of myself!
+Dialogue: 0,0:11:47.05,0:11:49.09,Default,,0,0,0,,Rouge almost got you\Nonce before.
+Dialogue: 0,0:11:49.41,0:11:51.05,Default,,0,0,0,,I'll take my chances!
+Dialogue: 0,0:11:57.57,0:12:00.09,Default,,0,0,0,,Then it will be\Nyour last chance.
+Dialogue: 0,0:12:03.37,0:12:04.85,Default,,0,0,0,,Who does that guy\Nthink he is, anyway?
+Dialogue: 0,0:12:05.13,0:12:06.41,Default,,0,0,0,,Bossing everybody around?
+Dialogue: 0,0:12:06.49,0:12:08.37,Default,,0,0,0,,[footsteps approaching]
+Dialogue: 0,0:12:09.65,0:12:12.93,Default,,0,0,0,,Listen, man,\NI already told you...
+Dialogue: 0,0:12:13.01,0:12:15.37,Default,,0,0,0,,You think\Nyou could handle me on your own?
+Dialogue: 0,0:12:20.81,0:12:22.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:33.13,0:12:34.61,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:12:37.65,0:12:38.77,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:12:42.29,0:12:44.05,Default,,0,0,0,,[imitating Robin]\NHot Spot, where are you?
+Dialogue: 0,0:12:44.13,0:12:45.57,Default,,0,0,0,,Are you okay?
+Dialogue: 0,0:12:46.73,0:12:48.53,Default,,0,0,0,,Robin, it's Rouge!
+Dialogue: 0,0:12:48.61,0:12:50.13,Default,,0,0,0,,[Rouge as Robin]\NStay where you are!
+Dialogue: 0,0:12:52.45,0:12:54.33,Default,,0,0,0,,I can't! She's here!
+Dialogue: 0,0:12:54.41,0:12:56.57,Default,,0,0,0,,Looks like you could use\Na little help after all.
+Dialogue: 0,0:12:56.65,0:12:58.69,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:12:58.77,0:13:00.13,Default,,0,0,0,,[Hot Spot]\NRobin!
+Dialogue: 0,0:13:14.17,0:13:16.45,Default,,0,0,0,,She can't hurt me\Nif she can't touch me.
+Dialogue: 0,0:13:16.53,0:13:17.89,Default,,0,0,0,,Oh, really?
+Dialogue: 0,0:13:19.53,0:13:22.17,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:22.25,0:13:24.13,Default,,0,0,0,,[screaming]
+Dialogue: 0,0:13:24.89,0:13:27.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:13:30.77,0:13:32.73,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:13:33.93,0:13:35.41,Default,,0,0,0,,[panting]
+Dialogue: 0,0:13:35.49,0:13:38.41,Default,,0,0,0,,We've gotta call the other\NTitans. We need backup!
+Dialogue: 0,0:13:38.49,0:13:40.85,Default,,0,0,0,,She broke my Communicator.\NGive me yours.
+Dialogue: 0,0:13:41.97,0:13:43.37,Default,,0,0,0,,Just throw it over!
+Dialogue: 0,0:13:43.45,0:13:45.41,Default,,0,0,0,,[panting]\NI'll call the others.
+Dialogue: 0,0:13:48.25,0:13:49.37,Default,,0,0,0,,[clattering]
+Dialogue: 0,0:13:49.45,0:13:50.77,Default,,0,0,0,,She's here.
+Dialogue: 0,0:13:50.85,0:13:53.21,Default,,0,0,0,,- How does she keep finding us?\N- It's you.
+Dialogue: 0,0:13:53.29,0:13:55.49,Default,,0,0,0,,You're giving our location away\Nwith your powers.
+Dialogue: 0,0:13:55.57,0:13:57.41,Default,,0,0,0,,She must have some kind\Nof heat-seeking device.
+Dialogue: 0,0:13:57.49,0:14:00.49,Default,,0,0,0,,- Power down.\N- I am not powering down!
+Dialogue: 0,0:14:00.57,0:14:02.57,Default,,0,0,0,,If I power down,\Nthen I'm a goner!
+Dialogue: 0,0:14:02.65,0:14:04.49,Default,,0,0,0,,If you don't,\Nthen we're both in trouble!
+Dialogue: 0,0:14:04.57,0:14:06.41,Default,,0,0,0,,Trust me, it's the only way\Nyou'll get out of this!
+Dialogue: 0,0:14:07.89,0:14:09.05,Default,,0,0,0,,Okay.
+Dialogue: 0,0:14:13.65,0:14:16.45,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:14:19.17,0:14:20.53,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:14:26.85,0:14:28.53,Default,,0,0,0,,[imitating Hot Spot]\NRobin, what is your location?
+Dialogue: 0,0:14:28.61,0:14:30.13,Default,,0,0,0,,I need your help!
+Dialogue: 0,0:14:30.85,0:14:31.97,Default,,0,0,0,,Rouge.
+Dialogue: 0,0:14:33.61,0:14:36.37,Default,,0,0,0,,Took you long enough\Nto figure it out.
+Dialogue: 0,0:14:45.29,0:14:47.93,Default,,0,0,0,,Hot Spot, are you okay?\NWhere are you?
+Dialogue: 0,0:14:48.01,0:14:50.45,Default,,0,0,0,,{\i1}[Communicator]\NSearching. Hot Spot located.{\i0}
+Dialogue: 0,0:14:52.53,0:14:54.65,Default,,0,0,0,,Wildebeest, now Hot Spot.
+Dialogue: 0,0:14:54.73,0:14:56.17,Default,,0,0,0,,The Titans are under attack!
+Dialogue: 0,0:15:11.89,0:15:13.53,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:13.61,0:15:15.85,Default,,0,0,0,,All this time you only wanted\Nthe Communicator
+Dialogue: 0,0:15:15.93,0:15:17.77,Default,,0,0,0,,so you could locate the Titans.
+Dialogue: 0,0:15:18.33,0:15:19.81,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:15:19.89,0:15:21.81,Default,,0,0,0,,Now no one can use it!
+Dialogue: 0,0:15:23.61,0:15:26.33,Default,,0,0,0,,I have grown tired\Nof our little game.
+Dialogue: 0,0:15:26.41,0:15:28.53,Default,,0,0,0,,Your time is up.
+Dialogue: 0,0:15:28.61,0:15:31.41,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:36.53,0:15:39.33,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:15:52.01,0:15:54.33,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:16:10.89,0:16:11.85,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:16:12.41,0:16:14.53,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:16:15.49,0:16:17.69,Default,,0,0,0,,{\i1}[Robin] Titans, have you\Nheard anything from Hot Spot?{\i0}
+Dialogue: 0,0:16:17.77,0:16:20.81,Default,,0,0,0,,- I've lost his signal!\N- No, Robin, we have not.
+Dialogue: 0,0:16:23.73,0:16:25.89,Default,,0,0,0,,He's down there somewhere.\NI'm going in.
+Dialogue: 0,0:16:31.49,0:16:33.65,Default,,0,0,0,,[Starfire on Communicator]\N{\i1}Robin,{\i0} you must be careful!
+Dialogue: 0,0:16:33.97,0:16:35.33,Default,,0,0,0,,Ijust hope I'm not too late.
+Dialogue: 0,0:16:49.85,0:16:51.01,Default,,0,0,0,,Hot Spot?
+Dialogue: 0,0:16:51.09,0:16:53.41,Default,,0,0,0,,[rumbling]
+Dialogue: 0,0:16:53.49,0:16:55.97,Default,,0,0,0,,Hot Spot, it's me, Robin!\NI got your message.
+Dialogue: 0,0:16:56.21,0:16:58.85,Default,,0,0,0,,I didn't send any message.\Nlt was Madame Rouge.
+Dialogue: 0,0:16:58.93,0:17:00.77,Default,,0,0,0,,She looked like Robin.\NYou look like Robin.
+Dialogue: 0,0:17:00.85,0:17:03.17,Default,,0,0,0,,You look like Robin,\Nbut I know you're Madame Rouge!
+Dialogue: 0,0:17:03.25,0:17:05.37,Default,,0,0,0,,You're always Madame Rouge.
+Dialogue: 0,0:17:05.45,0:17:07.33,Default,,0,0,0,,Not this time. Come with me.
+Dialogue: 0,0:17:07.41,0:17:09.85,Default,,0,0,0,,I've got the T-Ship.\NI can get you out of here.
+Dialogue: 0,0:17:09.93,0:17:12.73,Default,,0,0,0,,Don't listen to him.\NI'm the real Robin.
+Dialogue: 0,0:17:12.81,0:17:13.93,Default,,0,0,0,,[Qrunts]
+Dialogue: 0,0:17:24.17,0:17:26.37,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:17:26.61,0:17:28.41,Default,,0,0,0,,That's a pretty good likeness,\NRouge,
+Dialogue: 0,0:17:28.49,0:17:30.93,Default,,0,0,0,,but there's one thing\Nyou can't imitate.
+Dialogue: 0,0:17:32.29,0:17:35.09,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:39.65,0:17:41.33,Default,,0,0,0,,Your toys are of no use.
+Dialogue: 0,0:17:41.45,0:17:44.17,Default,,0,0,0,,Then we'll just have to fight\Nhand-to-hand.
+Dialogue: 0,0:17:51.89,0:17:54.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:17:59.89,0:18:02.69,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:11.57,0:18:14.17,Default,,0,0,0,,You'll have to do\Nbetter than that.
+Dialogue: 0,0:18:14.25,0:18:17.05,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:18:23.01,0:18:24.77,Default,,0,0,0,,I guess if I looked like you
+Dialogue: 0,0:18:24.85,0:18:26.73,Default,,0,0,0,,lwouldn't wanna\Nshow my face, either.
+Dialogue: 0,0:18:31.13,0:18:32.61,Default,,0,0,0,,I hope you don't have a problem
+Dialogue: 0,0:18:32.69,0:18:35.21,Default,,0,0,0,,getting beaten by a lady.
+Dialogue: 0,0:18:35.29,0:18:36.73,Default,,0,0,0,,You're no lady.
+Dialogue: 0,0:18:37.53,0:18:38.93,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:18:44.33,0:18:45.85,Default,,0,0,0,,[Hot Spot]\NRobin!
+Dialogue: 0,0:18:45.93,0:18:48.17,Default,,0,0,0,,Some people never learn.
+Dialogue: 0,0:18:53.33,0:18:56.13,Default,,0,0,0,,[explosions]
+Dialogue: 0,0:19:05.21,0:19:08.01,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:16.17,0:19:18.97,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:36.97,0:19:38.01,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:41.69,0:19:44.13,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:19:49.41,0:19:52.21,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:19:57.21,0:19:59.33,Default,,0,0,0,,[explosion]
+Dialogue: 0,0:20:00.41,0:20:03.21,Default,,0,0,0,,[crumbling]
+Dialogue: 0,0:20:18.81,0:20:19.93,Default,,0,0,0,,Hot Spot!
+Dialogue: 0,0:20:21.21,0:20:24.01,Default,,0,0,0,,[groaning]
+Dialogue: 0,0:20:25.69,0:20:28.13,Default,,0,0,0,,- You did it!\N- Just barely.
+Dialogue: 0,0:20:33.77,0:20:35.21,Default,,0,0,0,,You sure you're okay?
+Dialogue: 0,0:20:35.29,0:20:36.45,Default,,0,0,0,,I'm doing better now\Nthat I don't have
+Dialogue: 0,0:20:36.53,0:20:37.93,Default,,0,0,0,,Madame Rouge chasing after me.
+Dialogue: 0,0:20:38.01,0:20:39.49,Default,,0,0,0,,[Communicator beeps]
+Dialogue: 0,0:20:39.57,0:20:41.73,Default,,0,0,0,,- Robin here.\N- You are {\i1}okay?{\i0}
+Dialogue: 0,0:20:41.81,0:20:44.57,Default,,0,0,0,,Yeah, Hot Spot and I\Nare both fine.
+Dialogue: 0,0:20:44.65,0:20:46.89,Default,,0,0,0,,{\i1}[Starfire]\NThat is exceptional news!{\i0}
+Dialogue: 0,0:20:46.97,0:20:47.93,Default,,0,0,0,,Have you found Wildebeest?
+Dialogue: 0,0:20:48.01,0:20:50.45,Default,,0,0,0,,{\i1}No, we are still looking.{\i0}
+Dialogue: 0,0:20:50.53,0:20:52.69,Default,,0,0,0,,Tell Raven and the guys\NI'll be joining you soon.
+Dialogue: 0,0:20:52.77,0:20:53.85,Default,,0,0,0,,Robin out.
+Dialogue: 0,0:20:53.93,0:20:56.33,Default,,0,0,0,,Are you heading back\Nto the tower?
+Dialogue: 0,0:20:56.41,0:20:57.89,Default,,0,0,0,,The Teen Titans\Nwon't be going home
+Dialogue: 0,0:20:57.97,0:20:59.89,Default,,0,0,0,,until we stop\Nthe Brotherhood of Evil.
+Dialogue: 0,0:21:01.13,0:21:04.05,Default,,0,0,0,,Since your Communicator\Nis broken, take mine.
+Dialogue: 0,0:21:04.13,0:21:05.81,Default,,0,0,0,,You're giving me\Nyour Communicator?
+Dialogue: 0,0:21:05.89,0:21:07.85,Default,,0,0,0,,Now more than ever\Nwe need to keep in touch
+Dialogue: 0,0:21:07.93,0:21:09.81,Default,,0,0,0,,and share\Nany information we have.
+Dialogue: 0,0:21:13.69,0:21:16.49,Default,,0,0,0,,[whirring]
+Dialogue: 0,0:21:23.93,0:21:27.17,Default,,0,0,0,,[as Rouge]\NYes, Robin. Do keep in touch.
+Dialogue: 0,0:21:31.17,0:21:33.97,Default,,0,0,0,,[theme song]
+Dialogue: 0,0:21:42.17,0:21:45.09,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:45.17,0:21:47.85,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
+Dialogue: 0,0:21:47.93,0:21:50.53,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:50.61,0:21:53.37,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
+Dialogue: 0,0:21:53.45,0:21:56.21,Default,,0,0,0,,N' T-E-E-N T-I-T-A-N-S H"
+Dialogue: 0,0:21:56.29,0:21:58.93,Default,,0,0,0,,{\i1}IJ' Teen Titans let's go N'{\i0}
